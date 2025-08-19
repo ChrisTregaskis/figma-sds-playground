@@ -12,7 +12,7 @@ import process from "process";
 // Load environment variables
 function loadEnv() {
   try {
-    const envContent = readFileSync(".env.local", "utf8");
+    const envContent = readFileSync(".env", "utf8");
     envContent.split("\n").forEach((line) => {
       const [key, value] = line.split("=");
       if (key && value) {
@@ -20,7 +20,7 @@ function loadEnv() {
       }
     });
   } catch (error) {
-    console.log("⚠️  .env.local file not found");
+    console.log("⚠️  .env file not found");
   }
 }
 
@@ -113,7 +113,7 @@ async function testCurrentSetup() {
 
   console.log("\n✅ Current setup analysis complete!");
   console.log("\n📋 Next steps for you:");
-  console.log("1. Make sure FIGMA_ACCESS_TOKEN is set in .env.local");
+  console.log("1. Make sure FIGMA_ACCESS_TOKEN is set in .env");
   console.log("2. Run: npm run app:dev (to see current button)");
   console.log("3. Update primary color in Figma");
   console.log("4. Run: npm run script:tokens (to sync changes)");
