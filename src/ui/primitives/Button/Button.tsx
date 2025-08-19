@@ -21,7 +21,7 @@ export const Button = React.forwardRef(function Button(
     `button-variant-${variant}`,
   );
 
-  const { style, ...sharedProps } = props;
+  const { style, ...sharedProps } = props; // eslint-disable-line @typescript-eslint/no-unused-vars
 
   return isAnchorProps(props) ? (
     <RACLink
@@ -67,7 +67,7 @@ export const ButtonDanger = React.forwardRef(function Button(
     `button-variant-${variant}`,
   );
 
-  const { style, ...sharedProps } = props;
+  const { style, ...sharedProps } = props; // eslint-disable-line @typescript-eslint/no-unused-vars
 
   return isAnchorProps(props) ? (
     <RACLink
