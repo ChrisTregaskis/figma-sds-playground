@@ -1,0 +1,63 @@
+/* 
+ * Toast styles using design tokens extracted from Figma
+ * These CSS variables come directly from your Figma design!
+
+ * The !important rules ensure these styles override any inline styles
+ * from the toast library, allowing you to maintain consistent theming.
+ */
+
+.sds-toast-container {
+  font-family: var(--sds-typography-family-sans);
+}
+
+/* Success Toast - Uses the same green as your Figma Success variant */
+.sds-toast-success {
+  background: var(--sds-color-background-positive-tertiary) !important;
+  border-left: 4px solid var(--sds-color-border-positive-default) !important;
+  color: var(--sds-color-text-positive-default) !important;
+  border-radius: var(--sds-size-radius-200) !important;
+  box-shadow: var(--sds-effects-shadows-drop-shadow-200) !important;
+}
+
+.sds-toast-progress-success {
+  background: var(--sds-color-border-positive-default) !important;
+}
+
+/* Error Toast - Uses the same red as your Figma Error variant */
+.sds-toast-error {
+  background: var(--sds-color-background-danger-tertiary) !important;
+  border-left: 4px solid var(--sds-color-border-danger-default) !important;
+  color: var(--sds-color-text-danger-default) !important;
+  border-radius: var(--sds-size-radius-200) !important;
+  box-shadow: var(--sds-effects-shadows-drop-shadow-200) !important;
+}
+
+.sds-toast-progress-error {
+  background: var(--sds-color-border-danger-default) !important;
+}
+
+/* Warning Toast - Uses the same yellow as your Figma Warning variant */
+.sds-toast-warning {
+  background: var(--sds-color-background-warning-tertiary) !important;
+  border-left: 4px solid var(--sds-color-border-warning-default) !important;
+  color: var(--sds-color-text-warning-default) !important;
+  border-radius: var(--sds-size-radius-200) !important;
+  box-shadow: var(--sds-effects-shadows-drop-shadow-200) !important;
+}
+
+.sds-toast-progress-warning {
+  background: var(--sds-color-border-warning-default) !important;
+}
+
+/* Info Toast - Uses the same neutral colors as your Figma Info variant */
+.sds-toast-info {
+  background: var(--sds-color-background-neutral-tertiary) !important;
+  border-left: 4px solid var(--sds-color-border-neutral-default) !important;
+  color: var(--sds-color-text-neutral-default) !important;
+  border-radius: var(--sds-size-radius-200) !important;
+  box-shadow: var(--sds-effects-shadows-drop-shadow-200) !important;
+}
+
+.sds-toast-progress-info {
+  background: var(--sds-color-border-neutral-default) !important;
+}
